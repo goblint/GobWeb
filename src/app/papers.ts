@@ -2,6 +2,47 @@ import { Paper } from './paper';
 
 export const PAPERS: Paper[] = [
   {
+    link: 'https://link.springer.com/chapter/10.1007/978-981-92-8387-3_4',
+    title: 'Beyond Locks and Thread IDs: Static Data Race Detection Off the Beaten Path',
+    conference: 'APLAS',
+    year: 2027,
+    description: 'Presents and evaluates Goblint’s support for thread barriers, pthread_once, and locks held by ancestor threads.',
+    citation: '@inproceedings{10.1007/978-981-92-8387-3_4,\n\
+  author       = {Daniel Bund and Julian Erhard and Michael Petter and Michael Schwarz},\n\
+  editor       = {Lionel Parreaux and Peter Thiemann},\n\
+  title        = {Beyond Locks and Thread {ID}s: Static Data Race Detection Off the Beaten Path},\n\
+  booktitle    = {Programming Languages and Systems},\n\
+  series       = {Lecture Notes in Computer Science},\n\
+  volume       = {17183},\n\
+  year         = {2027},\n\
+  publisher    = {Springer Nature Singapore},\n\
+  address      = {Singapore},\n\
+  pages        = {67--88},\n\
+  isbn         = {978-981-92-8387-3},\n\
+  doi          = {10.1007/978-981-92-8387-3_4}\n\
+}',
+    authors: ['D. Bund', 'J. Erhard', 'M. Petter', 'M. Schwarz'],
+    video: null
+  },
+  {
+    link: 'https://arxiv.org/abs/2609.00246',
+    title: 'Beyond Locks and Thread IDs: Static Data Race Detection Off The Beaten Path (Extended Version)',
+    conference: 'arXiv CoRR',
+    year: 2026,
+    description: 'Extends Goblint’s digest framework for static data race detection to handle thread barriers, pthread_once, and locks held by ancestor threads.',
+    citation: '@misc{bund2026locksthreadidsstatic,\n\
+  title        = {Beyond Locks and Thread IDs: Static Data Race Detection Off The Beaten Path (Extended Version)},\n\
+  author       = {Daniel Bund and Julian Erhard and Michael Petter and Michael Schwarz},\n\
+  year         = {2026},\n\
+  eprint       = {2609.00246},\n\
+  archivePrefix = {arXiv},\n\
+  primaryClass = {cs.PL},\n\
+  url          = {https://arxiv.org/abs/2609.00246}\n\
+}',
+    authors: ['D. Bund', 'J. Erhard', 'M. Petter', 'M. Schwarz'],
+    video: null
+  },
+  {
     link: 'https://link.springer.com/chapter/10.1007/978-3-032-15700-3_15',
     title: 'Data Race Detection by Digest-Driven Abstract Interpretation',
     conference: 'VMCAI',
