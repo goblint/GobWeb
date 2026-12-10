@@ -43,6 +43,67 @@ export const PAPERS: Paper[] = [
     video: null
   },
   {
+    link: 'https://link.springer.com/chapter/10.1007/978-3-032-26220-2_22',
+    title: 'Mixed Flow-Sensitive Static Analysis: Engineering Modularity',
+    conference: 'FM',
+    year: 2026,
+    description: 'Describes how to build modular static analyses that combine flow-sensitive and flow-insensitive components.',
+    citation: '@inproceedings{DBLP:conf/fm/SeidlVES2026,\n\
+  abbr         = {FM},\n\
+  author       = {Helmut Seidl and Vesal Vojdani and Julian Erhard and Michael Schwarz},\n\
+  title        = {Mixed Flow-Sensitive Static Analysis: Engineering Modularity},\n\
+  booktitle    = {Formal Methods - 27th International Symposium},\n\
+  series       = {Lecture Notes in Computer Science},\n\
+  year         = {2026},\n\
+  month        = {May},\n\
+  html         = {https://link.springer.com/chapter/10.1007/978-3-032-26220-2_22},\n\
+  publisher    = {Springer}\n\
+}',
+    authors: ['H. Seidl', 'V. Vojdani', 'J. Erhard', 'M. Schwarz'],
+    video: null
+  },
+  {
+    link: 'https://link.springer.com/chapter/10.1007/978-3-032-22749-2_9',
+    title: 'Same Engine, Multiple Gears: Parallelizing Fixpoint Iteration at Different Granularities',
+    conference: 'TACAS',
+    year: 2026,
+    description: 'Presents ways to parallelize fixpoint iteration at different granularities within a single engine.',
+    citation: '@inproceedings{DBLP:conf/tacas/KocalSSS2026,\n\
+  abbr         = {TACAS},\n\
+  author       = {Ali Rasim Koçal and Michael Schwarz and Simmo Saan and Helmut Seidl},\n\
+  title        = {Same Engine, Multiple Gears: Parallelizing Fixpoint Iteration at Different Granularities},\n\
+  booktitle    = {Tools and Algorithms for the Construction and Analysis of Systems},\n\
+  series       = {Lecture Notes in Computer Science},\n\
+  year         = {2026},\n\
+  month        = {Apr},\n\
+  html         = {https://link.springer.com/chapter/10.1007/978-3-032-22749-2_9},\n\
+  code         = {https://zenodo.org/records/18186778},\n\
+  arxiv        = {2602.06680}\n\
+}',
+    authors: ['A. R. Koçal', 'M. Schwarz', 'S. Saan', 'H. Seidl'],
+    video: null
+  },
+  {
+    link: 'https://link.springer.com/chapter/10.1007/978-3-032-22749-2_26',
+    title: 'Goblint: A Portfolio for Mixed Flow-Sensitive Abstract Interpretation (Competition Contribution)',
+    conference: 'TACAS',
+    year: 2026,
+    description: 'Describes Goblint’s portfolio of mixed flow-sensitive analyses for the software verification competition.',
+    citation: '@inproceedings{DBLP:conf/tacas/SaanKPHESVS2026,\n\
+  abbr         = {TACAS},\n\
+  author       = {Simmo Saan and Ali Rasim Koçal and Michael Petter and Karoliine Holter and\n\
+                  Julian Erhard and Michael Schwarz and Vesal Vojdani and Helmut Seidl},\n\
+  title        = {Goblint: A Portfolio for Mixed Flow-Sensitive Abstract Interpretation (Competition Contribution)},\n\
+  booktitle    = {Tools and Algorithms for the Construction and Analysis of Systems},\n\
+  series       = {Lecture Notes in Computer Science},\n\
+  year         = {2026},\n\
+  month        = {Apr},\n\
+  html         = {https://link.springer.com/chapter/10.1007/978-3-032-22749-2_26}\n\
+}',
+    authors: ['S. Saan', 'A. R. Koçal', 'M. Petter', 'K. Holter', 'J. Erhard', 'M. Schwarz', 'V. Vojdani', 'H. Seidl'],
+    video: null
+  },
+  {
     link: 'https://link.springer.com/chapter/10.1007/978-3-032-15700-3_15',
     title: 'Data Race Detection by Digest-Driven Abstract Interpretation',
     conference: 'VMCAI',
