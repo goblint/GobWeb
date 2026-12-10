@@ -12,7 +12,7 @@ Run `ng generate component component-name` to generate a new component. You can 
 
 ## Build
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory. Use the `--prod` flag for a production build.
+Run `npm run build` to build the project with its local Angular CLI. Build artifacts are stored in `dist/`. For a production build, run `npm run build -- --prod`.
 
 ## Running unit tests
 
